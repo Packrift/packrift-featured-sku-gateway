@@ -1,0 +1,17 @@
+.DS_Store
+.vercel/
+.vercelignore
+vercel.json
+build-summary.json
+public-route-verification-*.json
+post-publish-*.json
+post_publish_*.py
+verify_*.py
+build_*.py
+STATUS-*.md
+swh-save-*.json
+swh-status-*.json
+swh-snapshot-*.json
+swh-revision-*.json
+swh-directory-*.json
+*.tmp

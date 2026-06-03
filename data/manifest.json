@@ -1,0 +1,18 @@
+{
+  "files": [
+    "/",
+    "/methodology/",
+    "/data/stats.json",
+    "/data/sample-featured-skus.jsonl",
+    "/agent-manifest.json",
+    "/openapi.json",
+    "/llms.txt",
+    "/llms-full.txt"
+  ],
+  "full_atlas": "https://packrift-featured-sku-atlas.vercel.app/",
+  "generated_at": "2026-06-03T00:20:28Z",
+  "site": "https://packrift-featured-sku-gateway.vercel.app",
+  "source_records": 203,
+  "source_sitemap_url_count": 254,
+  "title": "Packrift Featured SKU Gateway"
+}

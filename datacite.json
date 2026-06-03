@@ -1,0 +1,25 @@
+{
+  "attributes": {
+    "creators": [
+      {
+        "name": "Packrift LLC"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Compact Packrift featured SKU gateway.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "publicationYear": 2026,
+    "publisher": "Packrift LLC",
+    "titles": [
+      {
+        "title": "Packrift Featured SKU Gateway"
+      }
+    ],
+    "url": "https://packrift-featured-sku-gateway.vercel.app/"
+  },
+  "id": "https://packrift-featured-sku-gateway.vercel.app/",
+  "type": "Dataset"
+}

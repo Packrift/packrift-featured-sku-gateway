@@ -1,0 +1,10 @@
+# Packrift Featured SKU Gateway
+
+https://packrift-featured-sku-gateway.vercel.app/ is a compact public gateway for Packrift featured SKU rollups, source rank bands, and catalog bands.
+
+- Full atlas: https://packrift-featured-sku-atlas.vercel.app/
+- Stats JSON: https://packrift-featured-sku-gateway.vercel.app/data/stats.json
+- Sample JSONL: https://packrift-featured-sku-gateway.vercel.app/data/sample-featured-skus.jsonl
+- Agent Manifest: https://packrift-featured-sku-gateway.vercel.app/agent-manifest.json
+
+Boundary: static public featured-SKU reference only. No sales-rank claim, search-ranking claim, ChatGPT/Gemini placement claim, endorsement, live checkout rate, delivery promise, supplier cost, margin, customer/order/cart/payment, credential, private source path, or private freight claim.

@@ -1,0 +1,45 @@
+{
+  "info": {
+    "description": "A compact no-auth Packrift gateway for public featured SKU rows, source rank bands, catalog families, product types, price bands, and inventory bands.",
+    "title": "Packrift Featured SKU Gateway",
+    "version": "1.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/sample-featured-skus.jsonl": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "JSONL sample"
+          }
+        },
+        "summary": "Sample featured SKU rows"
+      }
+    },
+    "/data/stats.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Stats JSON"
+          }
+        },
+        "summary": "Featured SKU gateway stats"
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Sitemap XML"
+          }
+        },
+        "summary": "Gateway sitemap"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-featured-sku-gateway.vercel.app"
+    }
+  ]
+}

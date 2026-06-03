@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packrift-featured-sku-gateway.vercel.app/sitemap.xml

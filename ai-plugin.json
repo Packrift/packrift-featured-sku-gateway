@@ -1,0 +1,18 @@
+{
+  "api": {
+    "is_user_authenticated": false,
+    "type": "openapi",
+    "url": "https://packrift-featured-sku-gateway.vercel.app/openapi.json"
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contact_email": "farhan@packrift.com",
+  "description_for_human": "Public Packrift featured SKU gateway.",
+  "description_for_model": "Read Packrift static public featured SKU stats and sample rows without authentication.",
+  "legal_info_url": "https://packrift.com/policies/terms-of-service",
+  "logo_url": "https://packrift-featured-sku-gateway.vercel.app/favicon.svg",
+  "name_for_human": "Packrift Featured SKU Gateway",
+  "name_for_model": "packrift_featured_sku_gateway",
+  "schema_version": "v1"
+}

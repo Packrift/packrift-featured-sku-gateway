@@ -1,0 +1,61 @@
+{
+  "boundaries": [
+    "Static public featured-SKU reference only.",
+    "No sales-rank, search-ranking, AI placement, endorsement, live checkout, live rate, delivery-promise, supplier-cost, margin, customer, order, cart, payment, credentials, private source path, or private freight claim.",
+    "Verify live facts on Packrift.com before purchase decisions."
+  ],
+  "family_count": 4,
+  "full_atlas": "https://packrift-featured-sku-atlas.vercel.app/",
+  "gateway_sitemap_url_count": 20,
+  "generated_at": "2026-06-03T00:20:28Z",
+  "inventory_band_count": 2,
+  "price_band_count": 5,
+  "product_type_count": 4,
+  "rank_band_count": 10,
+  "rollups": {
+    "dimension_statuses": {
+      "catalog_spec_readback": 182,
+      "metafield": 21
+    },
+    "families": {
+      "boxes": 119,
+      "labels": 1,
+      "mailers": 80,
+      "tape": 3
+    },
+    "inventory_bands": {
+      "100 to 499": 94,
+      "500 plus": 109
+    },
+    "price_bands": {
+      "10 to 24": 53,
+      "100 plus": 18,
+      "25 to 49": 66,
+      "50 to 99": 64,
+      "under 10": 2
+    },
+    "product_types": {
+      "Boxes - Corrugated": 119,
+      "Boxes - Mailers": 80,
+      "Labels": 1,
+      "Tape": 3
+    },
+    "rank_bands": {
+      "001 to 025": 25,
+      "026 to 050": 25,
+      "051 to 075": 25,
+      "076 to 100": 25,
+      "101 to 125": 25,
+      "126 to 150": 22,
+      "151 to 175": 24,
+      "176 to 200": 25,
+      "201 to 225": 6,
+      "226 to 250": 1
+    }
+  },
+  "sample_count": 30,
+  "site": "https://packrift-featured-sku-gateway.vercel.app",
+  "source_public_safe_featured_skus": 203,
+  "source_sitemap_url_count": 254,
+  "title": "Packrift Featured SKU Gateway"
+}

@@ -1,0 +1,20 @@
+{
+  "homepage": "https://packrift-featured-sku-gateway.vercel.app/",
+  "name": "packrift-featured-sku-gateway",
+  "profile": "data-package",
+  "resources": [
+    {
+      "format": "json",
+      "mediatype": "application/json",
+      "name": "stats",
+      "path": "data/stats.json"
+    },
+    {
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "name": "sample-featured-skus",
+      "path": "data/sample-featured-skus.jsonl"
+    }
+  ],
+  "title": "Packrift Featured SKU Gateway"
+}

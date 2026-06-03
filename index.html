@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Packrift Featured SKU Gateway</title>
+  <meta name="description" content="A compact Packrift agent gateway for public featured SKU rollups, source rank bands, and catalog bands.">
+  <link rel="canonical" href="https://packrift-featured-sku-gateway.vercel.app/">
+  <link rel="alternate" type="text/plain" href="https://packrift-featured-sku-gateway.vercel.app/llms.txt">
+  <link rel="alternate" type="application/json" href="https://packrift-featured-sku-gateway.vercel.app/agent-manifest.json">
+  <link rel="alternate" type="application/json" href="https://packrift-featured-sku-gateway.vercel.app/openapi.json">
+  <style>
+    :root { color-scheme: light; --ink:#17222b; --muted:#53616d; --line:#d7dde5; --bg:#f7f8fa; --panel:#fff; --accent:#206d63; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+    header, main, footer { max-width:1120px; margin:0 auto; padding:28px; }
+    header { padding-top:42px; }
+    h1 { font-size:34px; line-height:1.08; margin:0 0 12px; letter-spacing:0; }
+    h2 { font-size:21px; margin:0 0 12px; }
+    p { color:var(--muted); max-width:900px; }
+    a { color:var(--accent); }
+    .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:24px 0; }
+    .stat { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px; min-height:82px; }
+    .stat strong { display:block; font-size:26px; color:var(--ink); }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .links a { border:1px solid var(--line); border-radius:6px; padding:8px 10px; background:#fff; text-decoration:none; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px; margin:20px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; border-bottom:1px solid var(--line); padding:8px; vertical-align:top; }
+    th { color:#2e3b46; }
+    @media (max-width:760px) { header, main, footer { padding:20px; } .stats, .grid { grid-template-columns:1fr; } h1 { font-size:28px; } table { font-size:13px; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Packrift Featured SKU Gateway","description":"Compact Packrift gateway for public featured SKU rollups, source rank bands, family/type bands, price bands, and inventory bands.","url":"https://packrift-featured-sku-gateway.vercel.app/","creator":{"@type":"Organization","name":"Packrift LLC","url":"https://packrift.com/"},"isBasedOn":"https://packrift-featured-sku-atlas.vercel.app/","dateModified":"2026-06-03T00:20:28Z","variableMeasured":["source rank band","catalog family","product type","price band","inventory band","image status","dimension status","public product URL"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://packrift-featured-sku-gateway.vercel.app/data/stats.json"},{"@type":"DataDownload","encodingFormat":"application/x-ndjson","contentUrl":"https://packrift-featured-sku-gateway.vercel.app/data/sample-featured-skus.jsonl"},{"@type":"DataDownload","encodingFormat":"text/html","contentUrl":"https://packrift-featured-sku-atlas.vercel.app/"}],"measurementTechnique":"Static public featured-SKU extraction from Packrift catalog-control rows."}</script>
+</head>
+<body>
+  <header>
+    <h1>Packrift Featured SKU Gateway</h1>
+    <p>Compact host-level gateway for the verified Packrift Featured SKU Atlas. It gives agents a small public map of featured SKU rows, source rank bands, catalog families, product types, price bands, and inventory bands without copying the full 254-URL atlas.</p>
+    <div class="links">
+      <a href="https://packrift-featured-sku-atlas.vercel.app/">Full atlas</a>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="/agent-manifest.json">Agent Manifest</a>
+      <a href="/openapi.json">OpenAPI</a>
+      <a href="/data/stats.json">Stats JSON</a>
+      <a href="/data/sample-featured-skus.jsonl">Sample JSONL</a>
+    </div>
+  </header>
+  <main>
+    <div class="stats">
+      <div class="stat"><strong>203</strong>public-safe featured SKUs</div>
+      <div class="stat"><strong>254</strong>full-atlas URLs</div>
+      <div class="stat"><strong>10</strong>source rank bands</div>
+      <div class="stat"><strong>4</strong>product types</div>
+    </div>
+    <section class="panel">
+      <h2>Sample Featured SKU Rows</h2>
+      <table><thead><tr><th>Source Rank</th><th>SKU</th><th>Family</th><th>Product Type</th><th>Price Band</th><th>Inventory Band</th><th>Atlas</th></tr></thead><tbody><tr><td>1</td><td><a href="https://packrift.com/products/2-5-8-x-1-weather-resistant-polyester-laser-labels-3000-case">LL251WR</a></td><td>labels</td><td>Labels</td><td>50 to 99</td><td>100 to 499</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/001-ll251wr-2-5-8-x-1-weather-resistant-polyester-laser-labels-3000-case/">atlas page</a></td></tr>
+<tr><td>2</td><td><a href="https://packrift.com/products/12-1-8-x-9-1-4-x-5-white-corrugated-literature-mailer-self-seal-50-pack">MFL1295</a></td><td>mailers</td><td>Boxes - Mailers</td><td>100 plus</td><td>100 to 499</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/002-mfl1295-12-1-8-x-9-1-4-x-5-white-corrugated-literature-mailer-self-seal-50-pack/">atlas page</a></td></tr>
+<tr><td>3</td><td><a href="https://packrift.com/products/10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle">1066</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>10 to 24</td><td>100 to 499</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/003-1066-10x6x6-ect-32-kraft-long-corrugated-boxes-25-bundle/">atlas page</a></td></tr>
+<tr><td>4</td><td><a href="https://packrift.com/products/14x10x8-ect-32-kraft-corrugated-boxes-standard-strength-shipping-bundle-of-25">14108</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>10 to 24</td><td>500 plus</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/004-14108-14x10x8-ect-32-kraft-corrugated-boxes-standard-strength-shipping-bundle-/">atlas page</a></td></tr>
+<tr><td>5</td><td><a href="https://packrift.com/products/20x14x12-ect-32-kraft-corrugated-boxes-bundle-of-20">201412</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>25 to 49</td><td>500 plus</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/005-201412-20x14x12-ect-32-kraft-corrugated-boxes-bundle-of-20/">atlas page</a></td></tr>
+<tr><td>6</td><td><a href="https://packrift.com/products/20x14x6-ect-32-kraft-corrugated-boxes-shallow-depth-design-bundle-of-25">20146</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>25 to 49</td><td>500 plus</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/006-20146-20x14x6-ect-32-kraft-corrugated-boxes-shallow-depth-design-bundle-of-25/">atlas page</a></td></tr>
+<tr><td>7</td><td><a href="https://packrift.com/products/6x6x5-ect-32-kraft-corrugated-boxes-reliable-strength-25-pack-bundle">665</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>under 10</td><td>500 plus</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/007-665-6x6x5-ect-32-kraft-corrugated-boxes-reliable-strength-25-pack-bundle/">atlas page</a></td></tr>
+<tr><td>8</td><td><a href="https://packrift.com/products/10x4x4-ect-32-kraft-corrugated-long-boxes-25-pack-bundle">1044</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>10 to 24</td><td>500 plus</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/008-1044-10x4x4-ect-32-kraft-corrugated-long-boxes-25-pack-bundle/">atlas page</a></td></tr>
+<tr><td>9</td><td><a href="https://packrift.com/products/10x5x4-ect-32-kraft-corrugated-boxes-ai-long-side-opening-bundle-of-25">1054</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>10 to 24</td><td>500 plus</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/009-1054-10x5x4-ect-32-kraft-corrugated-boxes-long-side-opening-25-bundle/">atlas page</a></td></tr>
+<tr><td>10</td><td><a href="https://packrift.com/products/10x5x5-ect-32-kraft-corrugated-boxes-long-design-bundle-of-25">1055</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>10 to 24</td><td>500 plus</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/010-1055-10x5x5-ect-32-kraft-corrugated-boxes-long-design-25-bundle/">atlas page</a></td></tr>
+<tr><td>11</td><td><a href="https://packrift.com/products/11x6x4-ect-32-kraft-corrugated-long-boxes-25-bundle">1164</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>10 to 24</td><td>100 to 499</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/011-1164-11x6x4-ect-32-kraft-corrugated-long-boxes-25-bundle/">atlas page</a></td></tr>
+<tr><td>12</td><td><a href="https://packrift.com/products/12x3x3-ect-32-kraft-corrugated-boxes-long-format-bundle-of-25">1233</a></td><td>boxes</td><td>Boxes - Corrugated</td><td>10 to 24</td><td>100 to 499</td><td><a href="https://packrift-featured-sku-atlas.vercel.app/sku/012-1233-12x3x3-ect-32-kraft-corrugated-boxes-long-format-25-bundle/">atlas page</a></td></tr></tbody></table>
+    </section>
+    <section class="grid">
+      <div class="panel"><h2>Rank Bands</h2><table><tr><th>001 To 025</th><td>25</td></tr>
+<tr><th>026 To 050</th><td>25</td></tr>
+<tr><th>051 To 075</th><td>25</td></tr>
+<tr><th>076 To 100</th><td>25</td></tr>
+<tr><th>101 To 125</th><td>25</td></tr>
+<tr><th>176 To 200</th><td>25</td></tr>
+<tr><th>151 To 175</th><td>24</td></tr>
+<tr><th>126 To 150</th><td>22</td></tr>
+<tr><th>201 To 225</th><td>6</td></tr>
+<tr><th>226 To 250</th><td>1</td></tr></table></div>
+      <div class="panel"><h2>Families</h2><table><tr><th>Boxes</th><td>119</td></tr>
+<tr><th>Mailers</th><td>80</td></tr>
+<tr><th>Tape</th><td>3</td></tr>
+<tr><th>Labels</th><td>1</td></tr></table></div>
+      <div class="panel"><h2>Product Types</h2><table><tr><th>Boxes - Corrugated</th><td>119</td></tr>
+<tr><th>Boxes - Mailers</th><td>80</td></tr>
+<tr><th>Tape</th><td>3</td></tr>
+<tr><th>Labels</th><td>1</td></tr></table></div>
+      <div class="panel"><h2>Price Bands</h2><table><tr><th>25 To 49</th><td>66</td></tr>
+<tr><th>50 To 99</th><td>64</td></tr>
+<tr><th>10 To 24</th><td>53</td></tr>
+<tr><th>100 Plus</th><td>18</td></tr>
+<tr><th>Under 10</th><td>2</td></tr></table></div>
+      <div class="panel"><h2>Inventory Bands</h2><table><tr><th>500 Plus</th><td>109</td></tr>
+<tr><th>100 To 499</th><td>94</td></tr></table></div>
+      <div class="panel"><h2>Dimension Statuses</h2><table><tr><th>Catalog Spec Readback</th><td>182</td></tr>
+<tr><th>Metafield</th><td>21</td></tr></table></div>
+    </section>
+    <section>
+      <h2>Boundary</h2>
+      <p>This gateway is a static public featured-SKU reference derived from a catalog source rank signal. It is not a sales-rank claim, endorsement, search-ranking claim, ChatGPT/Gemini placement claim, conversion forecast, live checkout source, delivery promise, real-time inventory source, supplier-cost file, margin disclosure, customer/order/cart/payment system, credential source, private source path, or private freight source. Packrift.com remains the source of truth for live buying, price, availability, shipping, and delivery decisions.</p>
+    </section>
+  </main>
+  <footer><p>Generated 2026-06-03T00:20:28Z from the verified Packrift Featured SKU Atlas.</p></footer>
+</body>
+</html>
